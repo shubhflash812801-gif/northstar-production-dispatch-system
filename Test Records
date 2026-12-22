@@ -1,0 +1,191 @@
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  1
+Enter customer name:  Apex Engineering
+Enter product name:  Coupling A
+Enter order quantity:  0
+
+Please enter a positive whole number.
+
+Enter order quantity:  100
+Enter due date:  30-12-2026
+
+Order added successfully!
+Order ID: 1
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  2
+
+
+CUSTOMER ORDER DETAILS
+Order ID: 1
+Customer: Apex Engineering
+Product: Coupling A
+Quantity: 100
+Due Date: 30-12-2026
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  3
+Enter product name:  Coupling A
+Enter production quantity:  100
+
+Product: Coupling A
+Material: Steel Rod
+Required Material: 50.0 kg
+Available Material: 500 kg
+Sufficient material available.
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  4
+Enter order ID:  4
+
+Order not found.
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  5
+
+No production batches available.
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  6
+
+No production batches available.
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  7
+
+
+
+*********************************************
+NORTHSTAR COMPONENTS - DAILY PRODUCTION REPORT
+*********************************************
+Total Orders Received: 1
+Total Customer Order Quantity: 100
+Total Planned Production: 0
+Total Produced: 0
+Total Rejected: 0
+Accepted Production: 0
+Batches on Quality Hold: 0
+Dispatch Completed: 0
+Finished Goods Available: 0
+Pending Dispatch: 0
+
+REMAINING RAW MATERIAL STOCK
+Steel Rod : 500 kg
+Steel Sheet : 300 kg
+Aluminium : 400 kg
+=============================================
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
+
+Enter your choice:  99
+
+Invalid choice. Please select 1 to 8.
+
+
+****************************************
+INDUSTRIAL PRODUCTION MANAGEMENT SYSTEM
+****************************************
+1. Add Customer Order
+2. View All Orders
+3. Check Raw Material Availability
+4. Create Production Batch
+5. Enter Quality Inspection Result
+6. Dispatch Finished Goods
+7. View Daily Production Report
+8. Exit
